@@ -1,6 +1,6 @@
-﻿int i= 1;
+﻿int i = 1;
 do
 {
     Console.WriteLine(i);
     i++;
-} while (i <= 5);
+} while (i <= 10);
