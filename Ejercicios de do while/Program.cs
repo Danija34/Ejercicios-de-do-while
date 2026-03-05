@@ -1,14 +1,9 @@
 ﻿int i = 1;
-Console.WriteLine("Numero|Tipo");
+int contador = 0;
 do
 {
-    if (i % 2 == 0)
-    {
-        Console.WriteLine($"{i}|Es par");
-    }
-    else
-    {
-        Console.WriteLine($"{i}|Es impar");
-    }
+    contador++;
+    Console.WriteLine($"Contador numero:{i}");
     i++;
-} while (i <= 20);
+} while (i <= 50);
+Console.WriteLine($"La cantidad de numeros total es:{contador}");
