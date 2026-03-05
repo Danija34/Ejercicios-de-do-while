@@ -1,9 +1,14 @@
 ﻿int i = 1;
-int tabla = 5;
-Console.WriteLine($"Tabla de multiplicar del:{tabla}");
+Console.WriteLine("Numero|Tipo");
 do
 {
-    int resultado = tabla * i;
-    Console.WriteLine($"{tabla}x{i}={resultado}");
+    if (i % 2 == 0)
+    {
+        Console.WriteLine($"{i}|Es par");
+    }
+    else
+    {
+        Console.WriteLine($"{i}|Es impar");
+    }
     i++;
-} while (i <= 10);
+} while (i <= 20);
