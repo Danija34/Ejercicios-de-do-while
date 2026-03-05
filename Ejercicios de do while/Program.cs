@@ -1,10 +1,9 @@
 ﻿int i = 1;
-int acumulador = 0;
+int tabla = 5;
+Console.WriteLine($"Tabla de multiplicar del:{tabla}");
 do
 {
-    acumulador = acumulador + i;
-    int suma = i + i;
-    Console.WriteLine($"Numero actual:{i}suma acumulada:{acumulador}");
+    int resultado = tabla * i;
+    Console.WriteLine($"{tabla}x{i}={resultado}");
     i++;
 } while (i <= 10);
-Console.WriteLine($"La suma total es de:{acumulador}");
