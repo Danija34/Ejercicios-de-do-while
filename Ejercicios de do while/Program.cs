@@ -1,10 +1,13 @@
-﻿double numero;
-double sumatotal = 0;
-Console.WriteLine("Suma de numeros (Ingrese 0 para finalizar)");
+﻿int numero;
+int contadornumeros = 0;
+Console.WriteLine("Ingrese numeros(Seleccione 0 para salir y mostrar cuantos numeros ingreso)");
 do
 {
-    Console.Write("Ingrese un numero: ");
-     numero= int.Parse(Console.ReadLine());
-    sumatotal += numero;
-} while (numero!= 0);
-Console.WriteLine($"La suma total es de:{sumatotal}");
+    Console.WriteLine("Ingrese un numero");
+    numero = int.Parse(Console.ReadLine());
+    if (numero != 0)
+    {
+        contadornumeros++;
+    }
+} while (numero != 0);
+Console.WriteLine($"Usted ingreso un total de {contadornumeros} numeros");
