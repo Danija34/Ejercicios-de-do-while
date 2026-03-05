@@ -1,13 +1,16 @@
 ﻿int numero;
-int contadornumeros = 0;
-Console.WriteLine("Ingrese numeros(Seleccione 0 para salir y mostrar cuantos numeros ingreso)");
+int numeromayor = 0;
+Console.WriteLine("Ingrese numeros(Prseione 0 para salir ademas se le mostrara cual numeros es mayor)");
 do
 {
     Console.WriteLine("Ingrese un numero");
     numero = int.Parse(Console.ReadLine());
     if (numero != 0)
     {
-        contadornumeros++;
+        if (numero > numeromayor)
+        {
+            numeromayor = numero;
+        }
     }
 } while (numero != 0);
-Console.WriteLine($"Usted ingreso un total de {contadornumeros} numeros");
+Console.WriteLine($"El numero mayor ingresado fue : {numeromayor}");
