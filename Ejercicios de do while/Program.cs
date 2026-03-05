@@ -1,9 +1,11 @@
-﻿int i = 1;
-int contador = 0;
+﻿int contador = 1;
+double sumatotal = 0;
+Console.WriteLine("Suma de 5 numeros");
 do
 {
+    Console.WriteLine($"Ingrese 5 numeros:{contador}");
+    double numeroingresado = double.Parse(Console.ReadLine());
+    sumatotal = sumatotal + numeroingresado;
     contador++;
-    Console.WriteLine($"Contador numero:{i}");
-    i++;
-} while (i <= 50);
-Console.WriteLine($"La cantidad de numeros total es:{contador}");
+} while (contador <= 5);
+Console.WriteLine($"La suma total de los numeros es:{sumatotal}");
