@@ -1,34 +1,11 @@
-﻿using System.Reflection.Emit;
-int opciones;
+﻿int numero;
+int i = 1;
+Console.Write("Que tabla desea multiplicar: ");
+numero = int.Parse(Console.ReadLine());
+Console.WriteLine($"Tabla del {numero}:");
 do
 {
-    Console.WriteLine("MENÚ opciones 0,1,2");
-    Console.WriteLine("Opcion. 1 Mostrar saludo");
-    Console.WriteLine("Opcion 2 Mostrar numero aleatorio");
-    Console.WriteLine("Opcion 0 Salir");
-    opciones = int.Parse(Console.ReadLine());
-
-    switch (opciones)
-    {
-        case 1:
-            {
-                Console.WriteLine("Hola");
-                break;
-            }
-        case 2:
-            {
-                Console.WriteLine("1");
-                break;
-            }
-        case 0:
-            {
-                Console.WriteLine("Salir");
-                break;
-            }
-        default:
-            {
-                Console.WriteLine("Opcion invalida");
-                break;
-            }
-    }
-} while (opciones != 0);
+    int resultado = numero * i;
+    Console.WriteLine($"{numero}X{i}={resultado}");
+    i++;
+} while (i <= 10);
