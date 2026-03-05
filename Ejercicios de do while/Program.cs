@@ -1,8 +1,10 @@
-﻿int numero = 1;
-Console.WriteLine("Numeros y sus cuadrados");
+﻿int i = 1;
+int acumulador = 0;
 do
 {
-    int cuadrado = numero * numero;
-    Console.WriteLine($"{numero}|{ cuadrado}");
-    numero++;
-} while (numero <= 10);
+    acumulador = acumulador + i;
+    int suma = i + i;
+    Console.WriteLine($"Numero actual:{i}suma acumulada:{acumulador}");
+    i++;
+} while (i <= 10);
+Console.WriteLine($"La suma total es de:{acumulador}");
