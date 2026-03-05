@@ -1,17 +1,13 @@
-﻿int intentos=0;
-string contrasena = "1234";
-Console.WriteLine("Ingrese su Contraseña");
+﻿int numero;
+int contador = 0;
+Console.WriteLine("Ingrese numeros se le mostraran cuales son pares(Presione 0 para finalizar)");
 do
 {
-    contrasena = Console.ReadLine();
-    intentos++;
-    if (contrasena == "1234")
+    Console.Write("Ingrese un numero: ");
+    numero = int.Parse(Console.ReadLine());
+    if (numero != 0 && numero % 2 == 0)
     {
-        Console.WriteLine("Contraseña Correcta");
+        contador++;
     }
-    else
-    {
-        Console.WriteLine("Contraseña Incorrecta Vuelva a intentarlo");
-    }
-} while (intentos <= 3);
-Console.WriteLine("Limite de intentos");
+} while (numero != 0);
+Console.WriteLine($"Cantidad de numeros pares ingresados : {contador}");
