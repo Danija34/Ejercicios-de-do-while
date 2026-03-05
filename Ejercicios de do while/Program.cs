@@ -1,13 +1,34 @@
-﻿int numero;
-int contador = 0;
-Console.WriteLine("Ingrese numeros se le mostraran cuales son pares(Presione 0 para finalizar)");
+﻿using System.Reflection.Emit;
+int opciones;
 do
 {
-    Console.Write("Ingrese un numero: ");
-    numero = int.Parse(Console.ReadLine());
-    if (numero != 0 && numero % 2 == 0)
+    Console.WriteLine("MENÚ opciones 0,1,2");
+    Console.WriteLine("Opcion. 1 Mostrar saludo");
+    Console.WriteLine("Opcion 2 Mostrar numero aleatorio");
+    Console.WriteLine("Opcion 0 Salir");
+    opciones = int.Parse(Console.ReadLine());
+
+    switch (opciones)
     {
-        contador++;
+        case 1:
+            {
+                Console.WriteLine("Hola");
+                break;
+            }
+        case 2:
+            {
+                Console.WriteLine("1");
+                break;
+            }
+        case 0:
+            {
+                Console.WriteLine("Salir");
+                break;
+            }
+        default:
+            {
+                Console.WriteLine("Opcion invalida");
+                break;
+            }
     }
-} while (numero != 0);
-Console.WriteLine($"Cantidad de numeros pares ingresados : {contador}");
+} while (opciones != 0);
