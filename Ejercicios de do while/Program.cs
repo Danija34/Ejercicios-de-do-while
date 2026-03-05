@@ -1,11 +1,17 @@
-﻿int numero;
+﻿int intentos=0;
+string contrasena = "1234";
+Console.WriteLine("Ingrese su Contraseña");
 do
 {
-    Console.Write("Ingrese numeros positivos(Ingrese un numero negativo para validar): ");
-    numero = int.Parse(Console.ReadLine());
-    if (numero <= 0)
+    contrasena = Console.ReadLine();
+    intentos++;
+    if (contrasena == "1234")
     {
-        Console.WriteLine("Error");
+        Console.WriteLine("Contraseña Correcta");
     }
-} while (numero >= 0);
-Console.WriteLine($"El numero valido ingresado es :{numero}");
+    else
+    {
+        Console.WriteLine("Contraseña Incorrecta Vuelva a intentarlo");
+    }
+} while (intentos <= 3);
+Console.WriteLine("Limite de intentos");
